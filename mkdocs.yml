@@ -1,0 +1,84 @@
+site_name: Eddy3D-Outdoor+ Documentation
+site_description: "A Grasshopper plugin for microclimate simulations.
+
+The plugin is based on the urbanMicroclimateFoam (UMF) open-source solver based on OpenFOAM, developed by the Chair of Building Physics at ETH Zürich the Canada Research Chair Tier I in Multiscale Building Physics at Université de Sherbrooke, Canada.
+
+Github repository: https://github.com/OpenFOAM-BuildingPhysics/urbanMicroclimateFoam
+Gitlab repository: https://gitlab.ethz.ch/openfoam-cbp/solvers/urbanmicroclimatefoam
+
+This project is partially funded by Perkins&Will Research. Their support has been instrumental in advancing this tool.
+
+This project originated from the VIP - Surrogate Models for Urban Regeneration during Fall 2024. Visit the documentation for more details and view the final presentation."
+theme:
+  name: material
+docs_dir: 'docs'
+
+nav:
+  - Home: index.md
+  - Components:
+      - 1 | Meta:
+          - Select Template: components/SelectTemplate.md
+      - Air:
+          - Air Region: components/AirRegion.md
+          - ABL Condition: components/ABLCondition.md
+      - Building:
+          - Building Region: components/BuildingRegion.md
+          - Building Mesh Settings: components/BuildingMeshSettings.md
+          - Building Material: components/BuildingMaterial.md
+          - Gmsh Mesh: components/GmshMesh.md
+      - Meta:
+          - Zero Gradient Value: components/ZeroGradientValue.md
+          - Uniform Vector Value: components/UniformVectorValue.md
+          - Create Address: components/CreateAddress.md
+          - Deconstruct Setting: components/DeconstructSetting.md
+          - Create Entry Key: components/CreateEntryKey.md
+          - Entry from a Key and Value: components/EntryfromaKeyandValue.md
+          - Deconstruct FileContainer: components/DeconstructFileContainer.md
+          - Deconstruct Region: components/DeconstructRegion.md
+          - Constant Value: components/ConstantValue.md
+          - Deconstruct Entry: components/DeconstructEntry.md
+          - Debugger: components/Debugger.md
+          - Create Setting: components/CreateSetting.md
+          - Calculated Vector Value: components/CalculatedVectorValue.md
+          - Uniform Value: components/UniformValue.md
+          - Calculated Value: components/CalculatedValue.md
+      - Metrics:
+          - CalcPET: components/CalcPET.md
+      - Simulation:
+          - Weather: components/Weather.md
+          - Check & Install Engine: components/CheckInstallEngine.md
+          - OpenFOAM List: components/OpenFOAMList.md
+          - Read OpenFOAM Case: components/ReadOpenFOAMCase.md
+          - CheckMesh: components/CheckMesh.md
+          - Simulation Settings: components/SimulationSettings.md
+          - Get Probes: components/GetProbes.md
+          - Simulation Mesh Settings: components/SimulationMeshSettings.md
+          - Plot Residuals: components/PlotResiduals.md
+          - Case Run: components/CaseRun.md
+          - Check Geometry: components/CheckGeometry.md
+          - Parse Case Logs: components/ParseCaseLogs.md
+          - Probing: components/Probing.md
+          - Deconstruct Weather: components/DeconstructWeather.md
+          - ViewFactors: components/ViewFactors.md
+          - Deconstruct Case: components/DeconstructCase.md
+          - UMCF Case: components/UMCFCase.md
+          - OpenFOAM Dictionary: components/OpenFOAMDictionary.md
+          - Box Domain: components/BoxDomain.md
+          - Timing Parameters: components/TimingParameters.md
+      - Terrain:
+          - Soil Material: components/SoilMaterial.md
+          - Terrain Surface Material: components/TerrainSurfaceMaterial.md
+          - Grass: components/Grass.md
+          - Advanced Terrain Mesh: components/AdvancedTerrainMesh.md
+          - Terrain Region: components/TerrainRegion.md
+          - Terrain Mesh Settings: components/TerrainMeshSettings.md
+      - Vegetation:
+          - Vegetation Region: components/VegetationRegion.md
+          - Vegetation Properties: components/VegetationProperties.md
+          - Vegetation Mesh Settings: components/VegetationMeshSettings.md
+      - Visualization:
+          - Read Cells: components/ReadCells.md
+          - Face Warnings: components/FaceWarnings.md
+          - Create OBJ: components/CreateOBJ.md
+          - Create Mesh: components/CreateMesh.md
+          - Read checkMesh: components/ReadcheckMesh.md

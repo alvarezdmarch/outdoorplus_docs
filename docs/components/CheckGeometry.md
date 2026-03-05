@@ -1,0 +1,21 @@
+# Check Geometry
+**Nickname:** Check Geo  
+**Location:** Eddy3D-Outdoor+ > Simulation  
+
+<img src="data:image/png;base64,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" alt="Check Geometry Icon" width="24" height="24">
+
+---
+
+## Description
+Tests for buildings and trees for Eddy3D-OutdoorPlus simulation.
+
+## Inputs
+| Name | Type | Access | Description |
+|---|---|---|---|
+| **UMCF Case** | `Generic Data` | item | The UMCF case to check. |
+| **Check Geometry** | `Boolean` | item | Whether to perform the geometry check. |
+
+## Outputs
+| Name | Type | Access | Description |
+|---|---|---|---|
+| **Logs** | `Text` | list | Log messages from the geometry check. |
